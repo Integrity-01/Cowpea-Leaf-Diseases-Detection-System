@@ -126,7 +126,8 @@ transform = transforms.Compose([
 
 
 # Main app interface
-st.markdown("<style>.stApp {background: linear-gradient(rgba(5,35,20,0.78), rgba(5,35,20,0.85)), url('https://raw.githubusercontent.com/Integrity-01/Cowpea-Leaf-Diseases-Detection-System/main/cowpea_background.jpg'); background-size: cover; background-position: center; background-attachment: fixed; color: white;}</style>", unsafe_allow_html=True)
+
+st.markdown("<style>.stApp {background: linear-gradient(rgba(3,25,14,0.82), rgba(3,25,14,0.88)), url('https://raw.githubusercontent.com/Integrity-01/Cowpea-Leaf-Diseases-Detection-System/main/cowpea_background.jpg'); background-size: cover; background-position: center; background-attachment: fixed; color: #FFFFFF;} section[data-testid='stSidebar'] {background: linear-gradient(180deg,#103D27,#071F15); } section[data-testid='stSidebar'] * {color: #F1F8F2;} .stApp h1,.stApp h2,.stApp h3,.stApp p,.stApp label {color: #F1F8F2;} div[data-testid='stFileUploader'] {background: rgba(255,255,255,0.94); padding: 14px; border-radius: 14px;} div.stButton > button {background: #387B48; color: white; border: none; border-radius: 10px; padding: 10px 22px; font-weight: 600;} div.stButton > button:hover {background: #4C995D; color: white; border: none;}</style>", unsafe_allow_html=True)
 st.markdown("---")
 st.markdown(f"### {translations['upload_label'][language]}")
 
