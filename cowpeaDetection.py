@@ -126,7 +126,7 @@ transform = transforms.Compose([
 
 
 # Main app interface
-st.markdown("<style>.stApp {background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.50)), url('https://raw.githubusercontent.com/Integrity-01/Cowpea-Leaf-Diseases-Detection-System/main/cowpea_background.jpg'); background-size: cover; background-position: center; background-attachment: fixed;}</style>", unsafe_allow_html=True)
+st.markdown("<style>.stApp {background-image: linear-gradient(color-mix(in srgb, var(--background-color) 50%, transparent), color-mix(in srgb, var(--background-color) 50%, transparent)), url('https://raw.githubusercontent.com/Integrity-01/Cowpea-Leaf-Diseases-Detection-System/main/cowpea_background.jpg'); background-size: cover; background-position: center; background-attachment: fixed; color: var(--text-color);} .stApp h1,.stApp h2,.stApp h3,.stApp p,.stApp label {color: var(--text-color);} section[data-testid='stSidebar'] {background: var(--secondary-background-color);} section[data-testid='stSidebar'] * {color: var(--text-color);} div[data-testid='stFileUploader'] {background: var(--secondary-background-color); border-radius: 12px; color: var(--text-color);} div[data-baseweb='select'] {background: var(--secondary-background-color);} div[data-baseweb='select'] * {color: var(--text-color);}</style>", unsafe_allow_html=True)
 st.markdown("---")
 st.markdown(f"### {translations['upload_label'][language]}")
 
