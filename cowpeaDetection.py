@@ -126,6 +126,7 @@ transform = transforms.Compose([
 
 
 # Main app interface
+st.markdown("<style>.stApp {background: linear-gradient(rgba(255,255,255,0.72), rgba(255,255,255,0.72)), url('https://raw.githubusercontent.com/Integrity-01/Cowpea-Leaf-Diseases-Detection-System/main/cowpea_background.jpg'); background-size: cover; background-position: center; background-attachment: fixed;}</style>", unsafe_allow_html=True)
 st.markdown(f"## {translations['title'][language]}")
 st.markdown("---")
 st.markdown(f"### {translations['upload_label'][language]}")
